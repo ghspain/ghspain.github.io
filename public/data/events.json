@@ -1,14 +1,5 @@
 [
   {
-    "uid": "evt-xX9uKDlfH01wGw0@events.lu.ma",
-    "title": "GitHub Universe 2025 - Watch Party - Madrid",
-    "start": "2025-10-28T17:00:00.000Z",
-    "end": "2025-10-28T19:00:00.000Z",
-    "url": "https://lu.ma/event/evt-xX9uKDlfH01wGw0",
-    "description": "Get up-to-date information at: https://luma.com/a6t2o8l5\n\nAddress:\nCelonis SL\nMadrid, Comunidad de Madrid\nSpain\n\nHosted by GitHub Community Spain",
-    "location": "Celonis SL, Pl. de Manuel Gómez-Moreno, 2, Tetuán, 28020 Madrid, Spain"
-  },
-  {
     "uid": "evt-Jz3HPzd9MzW7X7x@events.lu.ma",
     "title": "GitHub Universe 2025 Watch Party Malagueña & The Lord of the Webhooks ✨",
     "start": "2025-10-28T17:00:00.000Z",
@@ -16,6 +7,15 @@
     "url": "https://lu.ma/event/evt-Jz3HPzd9MzW7X7x",
     "description": "Get up-to-date information at: https://luma.com/6t5bajn1\n\nAddress:\nC. Don Cristian, 2\nEdificio Oficina 2.14\nMálaga, Andalucía\nSpain\n\nHosted by GitHub Community Spain",
     "location": "C. Don Cristian, 2, Distrito Centro, 29007 Málaga, Spain"
+  },
+  {
+    "uid": "evt-xX9uKDlfH01wGw0@events.lu.ma",
+    "title": "GitHub Universe 2025 - Watch Party - Madrid",
+    "start": "2025-10-28T17:00:00.000Z",
+    "end": "2025-10-28T19:00:00.000Z",
+    "url": "https://lu.ma/event/evt-xX9uKDlfH01wGw0",
+    "description": "Get up-to-date information at: https://luma.com/a6t2o8l5\n\nAddress:\nCelonis SL\nMadrid, Comunidad de Madrid\nSpain\n\nHosted by GitHub Community Spain",
+    "location": "Celonis SL, Pl. de Manuel Gómez-Moreno, 2, Tetuán, 28020 Madrid, Spain"
   },
   {
     "uid": "evt-jOugTKRJeGskcLN@events.lu.ma",
